@@ -106,7 +106,6 @@ git tag vX.Y.Z && git push && git push --tags
 ## Pendientes
 
 - **PHPCS 4**: no se puede subir mientras `wp-coding-standards/wpcs` exija `squizlabs/php_codesniffer` `^3.x` (WPCS 3.4.1). Revisar al salir WPCS 4.
-- **`Requires at least: 6.0`** es incoherente con `Requires PHP: 8.2` (WordPress no admite PHP 8.2 hasta 6.1); revisarlo y fijarlo a la versión más antigua probada de verdad.
 
 ## Documentación operacional
 - **Referencia principal (arquitectura, API, ajustes):** https://bookstack.planea.com.es/books/geek-parade/page/ref-wp-agent-ready-plugin-wordpress-para-agentes-ia

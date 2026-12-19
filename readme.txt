@@ -2,7 +2,7 @@
 Contributors: planeasoluciones
 Tags: ai, llm, rest-api, agents, mcp
 Requires at least: 6.1
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 0.12.0
 Requires PHP: 8.2
 License: GPLv2 or later
